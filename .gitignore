@@ -1,0 +1,50 @@
+## [Visual Studio]
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.doccache
+*.suo
+*.user
+*.userosscache
+*.sln.doccache
+*.sqlproj.user
+
+## [Visual Studio Code]
+.vscode/
+
+## [Build Results]
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+
+## [NuGet]
+*.nupkg
+*.snupkg
+# NuGet packages folder
+packages/
+# Restore symbol link files
+obj/*.nuget.*
+# Restore lock file
+project.assets.json
+
+## [Settings]
+# AppSettings secrets should not be committed
+# appsettings.Development.json
+# appsettings.Production.json
+
+## [OS]
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## [User-specific files]
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.doccache
